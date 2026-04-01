@@ -1,0 +1,32 @@
+{
+    "tasks": [
+        {
+            "type": "cppbuild",
+            "label": "Build mini_git",
+            "command": "D:\\msys64\\ucrt64\\bin\\g++.exe",
+            "args": [
+                "-fdiagnostics-color=always",
+                "-g",
+                "BranchManager.cpp",
+                "Commit_Queue_Manager.cpp",
+                "FileManager.cpp",
+                "main.cpp",
+                "undo_redo.cpp",
+                "-o",
+                "${workspaceFolder}\\mini_git.exe"
+            ],
+            "options": {
+                "cwd": "${workspaceFolder}"
+            },
+            "problemMatcher": [
+                "$gcc"
+            ],
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "detail": "Build all project source files into mini_git.exe."
+        }
+    ],
+    "version": "2.0.0"
+}
